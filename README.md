@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pradeepsai614-tech/LeetCode-sol/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1920-build-array-from-permutation](https://github.com/pradeepsai614-tech/LeetCode-sol/tree/master/1920-build-array-from-permutation) |
 ## Simulation
 |  |
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pradeepsai614-tech/LeetCode-sol/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0680-valid-palindrome-ii](https://github.com/pradeepsai614-tech/LeetCode-sol/tree/master/0680-valid-palindrome-ii) |
 ## String
 |  |
@@ -21,4 +23,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/pradeepsai614-tech/LeetCode-sol/tree/master/0680-valid-palindrome-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pradeepsai614-tech/LeetCode-sol/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
